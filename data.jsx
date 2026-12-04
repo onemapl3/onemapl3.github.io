@@ -9,8 +9,8 @@ const careerPortfolioData = {
     kicker: { en: "Curriculum Vitae", zh: "Curriculum Vitae · 履历" },
     title: { en: "Systems I built,\nand what changed.", zh: "我构建过的系统，\n和它们改变的数字。" },
     intro: {
-      en: "Senior software engineer with a backend and distributed-systems foundation. At Flowith I build an unreleased multi-user agent product and deliver a private AI workbench for an enterprise client. Before that I worked across cloud security, map services, identity, blockchain infrastructure, and satellite digital twins, and I ship my own AI products end to end.",
-      zh: "高级软件工程师，后端与分布式系统出身。现在在 Flowith 开发一款尚未发布的多人 Agent 协作产品，并为企业客户交付私有化 AI 工作台。此前在阿里云、滴滴、微软、Nethermind 与 Space AIC 参与云安全、地图服务、身份系统、区块链基础设施与卫星数字孪生；也独立构建 AI 产品，把新的模型能力变成真正可用的完整系统。"
+      en: "Senior software engineer with a backend and distributed-systems foundation. I have worked across cloud security, map services, identity, blockchain infrastructure, and satellite digital twins, and now ship AI products end to end.",
+      zh: "高级软件工程师，后端与分布式系统出身。曾在阿里云、滴滴、微软、Nethermind 与 Space AIC 参与云安全、地图服务、身份系统、区块链基础设施与卫星数字孪生；也独立构建 AI 产品，把新的模型能力变成真正可用的完整系统。"
     }
   },
   evidence: [
@@ -20,43 +20,12 @@ const careerPortfolioData = {
   ],
   career: [
     {
-      id: "flowith",
-      year: "2026",
-      company: "Flowith",
-      role: { en: "Full-Stack Engineer", zh: "全栈工程师" },
-      place: { en: "Shanghai, China", zh: "上海，中国" },
-      dates: { en: "Nov 2026 · Present", zh: "2026.11 · 至今" },
-      category: { en: "Agent products", zh: "Agent 产品" },
-      impact: { value: "Web · Mac · iOS", en: "three clients", zh: "同一功能三端交付" },
-      summary: {
-        en: "Build an unreleased product where a team shares computers, agents, and conversations, shipping each feature across web, Mac, and iOS. Also deliver a private AI workbench on site for an enterprise client.",
-        zh: "开发一款尚未发布的多人 Agent 协作产品：团队共享电脑、Agent 与对话，同一功能在 Web、Mac 与 iOS 三端交付；同时为一家企业客户驻场交付私有化 AI 工作台。"
-      },
-      details: {
-        en: [
-          "Built the personal agent that watches a member's agent conversations, checks whether a teammate already owns a task before starting, turns requests into tracked to-dos handed to new conversations, and surfaces decisions that need the member without letting later messages bury them. Merges and production pushes require the member's own approval and are refused on the machine itself. Shipped on web and in the native SwiftUI iOS app.",
-          "Gave each member of a shared Mac a separate system user per workspace, so logins, keys, and private files stay apart while members still use the owner's tools, Docker (through a checked socket that mounts only their own folders), SSH keys, and screens. A local gateway on the machine carries their Claude Code and Codex requests.",
-          "Made credentials follow the person: one-time secure prompts deliver a secret only to the requester's own system user, environment variables are stored encrypted and handed to whichever computer runs the turn, and members can lend credentials to a teammate's agent.",
-          "Shipped a browser beside each conversation: one Chrome per member driven over the DevTools protocol, with frames streamed to web and phone through a Durable Object. People can click, drag, or solve a captcha, the agent pauses while they do, and any page element can be sent to the agent with its path and a screenshot.",
-          "For a manufacturing and export client, delivered an on-premises AI workbench connected to their ERP, CRM, and DingTalk sign-in: knowledge-base permissions, contract pre-review, export invoices drafted from sales orders, logistics reconciliation from PDF bills, business reports, and print-ready production artwork."
-        ],
-        zh: [
-          "开发替成员推进工作的个人 Agent：盯着成员的多条 Agent 对话，接活前先查团队里是否已有人在做，把要办的事记成待办并派给新对话去做，要本人拍板的事单独提出、不被后续消息盖掉；合并与推正式环境只认本人授权，在电脑上的执行端直接拒绝。网页与原生 iOS（SwiftUI）客户端同步交付。",
-          "共享 Mac 的成员隔离：每位成员按 Workspace 使用独立系统用户，登录、密钥与私人文件互相隔离，同时能用机主的工具、Docker（经检查的入口，只许挂自己的目录）、SSH 钥匙和屏幕；成员的 Claude Code / Codex 请求由本机网关统一转发。",
-          "凭据跟人走：一次性安全输入框只把密钥交给请求者自己的系统用户；环境变量加密保存，每轮交给实际运行的电脑；成员可以把自己的凭据授权给同事的 Agent 使用。",
-          "对话旁的浏览器：每位成员一个 Chrome，经 DevTools 协议驱动，画面通过 Durable Object 实时送到网页和手机；人可以直接点击、拖动、过验证码，人一动手 Agent 就暂停；页面元素可带路径和截图一键发给 Agent。",
-          "为一家制造与外贸企业交付部署在客户机房的私有化 AI 工作台：接入 ERP、CRM 与钉钉登录，完成资料库权限、合同预审、按销售单起草外贸单证、读取 PDF 账单做物流对账、经营报表与印刷制作稿生成。"
-        ]
-      },
-      stack: "TypeScript · React 19 · Cloudflare Workers / Durable Objects · Hono · Swift / SwiftUI · Chrome DevTools Protocol · Prisma · PostgreSQL"
-    },
-    {
       id: "space-aic",
       year: "2026",
       company: "Space AIC",
       role: { en: "Software Engineer", zh: "软件工程师" },
       place: { en: "Shanghai, China", zh: "上海，中国" },
-      dates: { en: "Mar · Sep 2026", zh: "2026.03 · 09" },
+      dates: { en: "Mar 2026 · Present", zh: "2026.03 · 至今" },
       category: { en: "Digital twin", zh: "数字孪生" },
       impact: { value: "15,000+", en: "satellites supported", zh: "支持卫星规模" },
       summary: {
@@ -206,21 +175,6 @@ const careerPortfolioData = {
       ]
     },
     {
-      id: "oneflow",
-      year: "2026",
-      title: "OneFlow",
-      zhTitle: "摄影作品发布工作台",
-      category: "Building now",
-      filter: "tools",
-      status: { en: "In daily use · private", zh: "自用中 · 未公开" },
-      description: {
-        en: "My photo-publishing pipeline. I pick photos on the iPhone, group them into posts, apply frames and edits, and an agent on the Mac drafts captions in my voice. Publisher machines, a Mac and an iPad, then fill in the post on Xiaohongshu, Douyin, Bilibili, X and WeChat through browser and device automation, with several accounts per platform and queue progress reported back to the phone. One SwiftUI app runs on iPhone, iPad and Mac.",
-        zh: "我自己的照片发布流水线：在 iPhone 上选片、分成一条条帖子、套边框和做基础调整，Mac 上的 Agent 按我的口吻写文案；再由 Mac 与 iPad 两台发布机通过浏览器和设备自动化，把帖子填进小红书、抖音、哔哩哔哩、X 与微信，一个平台可挂多个账号，排队进度实时回到手机。iPhone、iPad、Mac 用同一个 SwiftUI 应用。"
-      },
-      stack: "SwiftUI · Python · Node.js · browser automation · Codex",
-      links: []
-    },
-    {
       id: "type-machine",
       year: "2026",
       title: "Type Machine",
@@ -235,6 +189,7 @@ const careerPortfolioData = {
       stack: "Next.js · Web Share Target · OCR · ffmpeg · SQLite",
       links: [
         { label: "Live", href: "https://app.type-machine.com" },
+        { label: "GitHub", href: "https://github.com/onemapl3/type-machine" },
         { label: "小红书", href: "https://www.xiaohongshu.com/explore/69e7518c000000002102f6fa" }
       ]
     },
@@ -253,6 +208,7 @@ const careerPortfolioData = {
       stack: "Next.js 16 · Prisma · OAuth2 · SSE · Anthropic · Fly.io",
       links: [
         { label: "Live", href: "https://timemachine-app.fly.dev" },
+        { label: "GitHub", href: "https://github.com/onemapl3/timemachine" },
         { label: "小红书", href: "https://www.xiaohongshu.com/explore/69a82d78000000000e00d183" }
       ]
     },
@@ -294,9 +250,9 @@ const careerPortfolioData = {
   ],
   skills: [
     { en: "Core engineering", zh: "核心工程", value: "Go · Python · TypeScript / JavaScript · SQL · C / C++ · Java · Shell · RPC · gRPC · REST" },
-    { en: "AI & agent engineering", zh: "AI 与 Agent 工程", value: "agent harness · multi-agent orchestration · Claude Code · Codex · MCP · agent skills · browser agents (Chrome DevTools Protocol) · RAG · vector databases · Anthropic API · OpenAI SDK" },
-    { en: "Cloud & data", zh: "云与数据", value: "Docker · Kubernetes · Cloudflare Workers / Durable Objects · AWS ECS / Lambda / RDS · GCP · Azure · PostgreSQL · MySQL · Redis · Qdrant" },
-    { en: "Product delivery", zh: "产品交付", value: "React · Next.js · SwiftUI · React Native · Cesium · ECharts · FastAPI · Gin · Prisma · Playwright · observability" }
+    { en: "AI & agent engineering", zh: "AI 与 Agent 工程", value: "agent harness · multi-agent orchestration · Claude Code · Codex · MCP · agent skills · RAG · vector databases · Anthropic API · OpenAI SDK" },
+    { en: "Cloud & data", zh: "云与数据", value: "Docker · Kubernetes · AWS ECS / Lambda / RDS · GCP · Azure · PostgreSQL · MySQL · Redis · Qdrant" },
+    { en: "Product delivery", zh: "产品交付", value: "React · Next.js · React Native · Cesium · ECharts · FastAPI · Gin · Prisma · Playwright · observability" }
   ],
   education: [
     { school: "University of Illinois Urbana-Champaign", zhSchool: "伊利诺伊大学厄巴纳-香槟分校", degree: "Master of Computer Science", zhDegree: "Master of Computer Science", dates: "2022—2024", gpa: "GPA 3.56 / 4.0" },
