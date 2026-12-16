@@ -271,8 +271,7 @@ const careerPortfolioData = {
     { id: "linkedin", label: "LinkedIn", handle: "fengyizhang-profile", icon: "assets/social/linkedin.png", href: "https://www.linkedin.com/in/fengyizhang-profile" },
     { id: "github", label: "GitHub", handle: "onemapl3", icon: "assets/social/github.png", href: "https://github.com/onemapl3" },
     { id: "x", label: "X", handle: "@onemaple7", icon: "assets/social/x.png", href: "https://x.com/onemaple7" },
-    { id: "xhs-photo", label: { en: "rednote", zh: "小红书" }, sub: { en: "Photography", zh: "摄影号" }, handle: "一枫ONEMAPLE", icon: "assets/social/xhs.png", href: "https://www.xiaohongshu.com/user/profile/629f209f000000001000966b" },
-    { id: "xhs-life", label: { en: "rednote", zh: "小红书" }, sub: { en: "Everyday", zh: "生活版" }, handle: "一枫ONEMAPLE（生活版）", icon: "assets/social/xhs.png", href: "https://www.xiaohongshu.com/user/profile/654ef4ec000000000202b76f" }
+    { id: "xhs", label: { en: "rednote", zh: "小红书" }, handle: "一枫ONEMAPLE", icon: "assets/social/xhs.png", href: "https://www.xiaohongshu.com/user/profile/629f209f000000001000966b" }
   ],
   skills: [
     { en: "Core engineering", zh: "核心工程", value: "Go · Python · TypeScript / JavaScript · SQL · C / C++ · Java · Shell · RPC · gRPC · REST" },
