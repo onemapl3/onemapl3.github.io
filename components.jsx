@@ -142,32 +142,7 @@ function ProjectsSection({ lang }) {
       />
       <div className="filter-bar">{filters.map((item) => <button key={item.id} type="button" className={filter === item.id ? "filter-button is-active" : "filter-button"} aria-pressed={filter === item.id} onClick={() => setFilter(item.id)}>{copy(item, lang)}</button>)}<span className="filter-count">{visible.length} / {data.projects.length}</span></div>
       <div className="project-ledger">{visible.map((item) => <ProjectRow key={item.id} item={item} lang={lang} />)}</div>
-      <FollowStrip lang={lang} />
     </section>
-  );
-}
-
-function FollowStrip({ lang }) {
-  const data = window.careerPortfolioData;
-  return (
-    <div className="follow-strip" aria-labelledby="follow-title">
-      <div className="follow-intro">
-        <div className="eyebrow">Follow &amp; contact · 关注与联系</div>
-        <h3 id="follow-title">{lang === "zh" ? <>新作品和产品更新，<br />先发在这里。</> : "New work and product updates land here first."}</h3>
-      </div>
-      <div className="follow-links">
-        {data.follow.map((item) => {
-          const external = !item.href.startsWith("mailto:");
-          return (
-            <a key={item.id} href={item.href} {...(external ? { target: "_blank", rel: "noreferrer" } : {})}>
-              <small>{copy(item.platform, lang)}</small>
-              <strong>{item.name}<Icon name="arrow-up-right" size={12} /></strong>
-              <span>{copy(item.note, lang)}</span>
-            </a>
-          );
-        })}
-      </div>
-    </div>
   );
 }
 
@@ -192,8 +167,28 @@ function EducationSection({ lang }) {
 }
 
 function Footer({ lang }) {
+  const data = window.careerPortfolioData;
   return (
-    <footer id="contact" className="site-footer"><div><div className="eyebrow">Open to the right problem · 联系</div><h2>{lang === "zh" ? "如果你正在构建复杂的东西，聊聊。" : "If you are building something complex, let's talk."}</h2></div><div className="footer-links"><a href="mailto:me.fzhang@gmail.com">me.fzhang@gmail.com <Icon name="arrow-up-right" size={13} /></a><a href="https://www.linkedin.com/in/fengyizhang-profile" target="_blank" rel="noreferrer">LinkedIn <Icon name="arrow-up-right" size={13} /></a><a href="https://github.com/onemapl3" target="_blank" rel="noreferrer">GitHub <Icon name="arrow-up-right" size={13} /></a></div></footer>
+    <footer id="contact" className="site-footer">
+      <div><div className="eyebrow">Open to the right problem · 联系</div><h2>{lang === "zh" ? "如果你正在构建复杂的东西，聊聊。" : "If you are building something complex, let's talk."}</h2></div>
+      <ul className="contact-icons" aria-label={lang === "zh" ? "联系方式与社交账号" : "Contact and social accounts"}>
+        {data.contact.map((item) => {
+          const name = copy(item.label, lang);
+          const sub = item.sub ? copy(item.sub, lang) : "";
+          const label = [name, sub, item.handle].filter(Boolean).join(" · ");
+          const external = !item.href.startsWith("mailto:");
+          return (
+            <li key={item.id}>
+              <a href={item.href} title={label} aria-label={label} {...(external ? { target: "_blank", rel: "noreferrer" } : {})}>
+                <span className={item.icon ? "contact-tile" : "contact-tile is-glyph"}>{item.icon ? <img src={item.icon} alt="" width="44" height="44" loading="lazy" /> : <Icon name={item.glyph} size={20} />}</span>
+                <span className="contact-name">{name}</span>
+                {sub && <span className="contact-sub">{sub}</span>}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </footer>
   );
 }
 

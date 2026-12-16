@@ -266,11 +266,13 @@ const careerPortfolioData = {
       ]
     }
   ],
-  follow: [
-    { id: "xhs-photo", platform: { en: "Xiaohongshu", zh: "小红书" }, name: "一枫ONEMAPLE", note: { en: "Photography", zh: "摄影号" }, href: "https://www.xiaohongshu.com/user/profile/629f209f000000001000966b" },
-    { id: "xhs-life", platform: { en: "Xiaohongshu", zh: "小红书" }, name: "一枫ONEMAPLE", note: { en: "Everyday life", zh: "生活版" }, href: "https://www.xiaohongshu.com/user/profile/654ef4ec000000000202b76f" },
-    { id: "x", platform: { en: "X", zh: "X" }, name: "@onemaple7", note: { en: "Updates", zh: "日常动态" }, href: "https://x.com/onemaple7" },
-    { id: "email", platform: { en: "Email", zh: "邮箱" }, name: "me.fzhang@gmail.com", note: { en: "Work and collaboration", zh: "工作与合作" }, href: "mailto:me.fzhang@gmail.com" }
+  contact: [
+    { id: "email", label: { en: "Email", zh: "邮箱" }, handle: "me.fzhang@gmail.com", glyph: "mail", href: "mailto:me.fzhang@gmail.com" },
+    { id: "linkedin", label: "LinkedIn", handle: "fengyizhang-profile", icon: "assets/social/linkedin.png", href: "https://www.linkedin.com/in/fengyizhang-profile" },
+    { id: "github", label: "GitHub", handle: "onemapl3", icon: "assets/social/github.png", href: "https://github.com/onemapl3" },
+    { id: "x", label: "X", handle: "@onemaple7", icon: "assets/social/x.png", href: "https://x.com/onemaple7" },
+    { id: "xhs-photo", label: { en: "rednote", zh: "小红书" }, sub: { en: "Photography", zh: "摄影号" }, handle: "一枫ONEMAPLE", icon: "assets/social/xhs.png", href: "https://www.xiaohongshu.com/user/profile/629f209f000000001000966b" },
+    { id: "xhs-life", label: { en: "rednote", zh: "小红书" }, sub: { en: "Everyday", zh: "生活版" }, handle: "一枫ONEMAPLE（生活版）", icon: "assets/social/xhs.png", href: "https://www.xiaohongshu.com/user/profile/654ef4ec000000000202b76f" }
   ],
   skills: [
     { en: "Core engineering", zh: "核心工程", value: "Go · Python · TypeScript / JavaScript · SQL · C / C++ · Java · Shell · RPC · gRPC · REST" },
