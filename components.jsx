@@ -175,7 +175,6 @@ const BRAND_SVG = {
 };
 
 function ContactMark({ mark }) {
-  if (mark === "mail") return <Icon name="mail" size={20} />;
   if (mark === "linkedin") return <img src="assets/social/linkedin.png" alt="" width="21" height="21" />;
   return <span className="mark-svg" dangerouslySetInnerHTML={{ __html: BRAND_SVG[mark] }} />;
 }
@@ -185,6 +184,8 @@ function Footer({ lang }) {
   return (
     <footer id="contact" className="site-footer">
       <div><div className="eyebrow">Open to the right problem · 联系</div><h2>{lang === "zh" ? "如果你正在构建复杂的东西，聊聊。" : "If you are building something complex, let's talk."}</h2></div>
+      <div className="footer-contact">
+      <span className="footer-email" aria-label={lang === "zh" ? "邮箱 me.fzhang@gmail.com" : "Email me.fzhang@gmail.com"}>{data.email}</span>
       <ul className="contact-icons" aria-label={lang === "zh" ? "联系方式与社交账号" : "Contact and social accounts"}>
         {data.contact.map((item) => {
           const label = `${copy(item.label, lang)} ${item.handle}`;
@@ -198,6 +199,7 @@ function Footer({ lang }) {
           );
         })}
       </ul>
+      </div>
     </footer>
   );
 }
