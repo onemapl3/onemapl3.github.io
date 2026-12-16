@@ -157,6 +157,24 @@ const careerPortfolioData = {
   ],
   projects: [
     {
+      id: "oneflow",
+      year: "2026",
+      title: "OneFlow",
+      zhTitle: "一站式发布流",
+      category: "Tools",
+      filter: "tools",
+      status: { en: "Mac download · iOS in TestFlight", zh: "Mac 版可下载 · iOS 内测中" },
+      description: {
+        en: "Organize once, and let photos, video, and writing flow on. Gather work from iPhone, iPad, and Mac into one project; OneFlow lays it out the way each platform expects and sends it to Xiaohongshu, Douyin, WeChat Moments, Bilibili, X, and WeChat Official Accounts in one go. The Mac in the study, the iPad in the living room, or a spare iPhone in a drawer can become your publisher: tap publish on the road, and they post for you at home. Mac version available to download; iPhone and iPad in TestFlight.",
+        zh: "整理一次，让照片、视频与文字顺流而去。iPhone、iPad、Mac 上的作品收进同一个项目，OneFlow 按每个平台的习惯铺陈妥当，一次发往小红书、抖音、朋友圈、B 站、X 和公众号。书房的 Mac、客厅的 iPad、抽屉里闲置的 iPhone 都能成为你的「发布机」：你在路上点一次发布，它们在家里替你发出。Mac 版可直接下载，iPhone 与 iPad 版在 TestFlight 内测。"
+      },
+      stack: "SwiftUI · iPhone / iPad / Mac · Python · device & browser automation · model-written captions",
+      links: [
+        { label: "Website", href: "https://oneflow.onemaple.cc" },
+        { label: "Download for Mac", href: "https://oneflow.onemaple.cc/download/OneFlow.dmg" }
+      ]
+    },
+    {
       id: "offercrew",
       year: "2026",
       title: "OfferCrew",
@@ -247,6 +265,12 @@ const careerPortfolioData = {
         { label: "Live", href: "https://amebook.onemaple.cc" }
       ]
     }
+  ],
+  follow: [
+    { id: "xhs-photo", platform: { en: "Xiaohongshu", zh: "小红书" }, name: "一枫ONEMAPLE", note: { en: "Photography", zh: "摄影号" }, href: "https://www.xiaohongshu.com/user/profile/629f209f000000001000966b" },
+    { id: "xhs-life", platform: { en: "Xiaohongshu", zh: "小红书" }, name: "一枫ONEMAPLE", note: { en: "Everyday life", zh: "生活版" }, href: "https://www.xiaohongshu.com/user/profile/654ef4ec000000000202b76f" },
+    { id: "x", platform: { en: "X", zh: "X" }, name: "@onemaple7", note: { en: "Updates", zh: "日常动态" }, href: "https://x.com/onemaple7" },
+    { id: "email", platform: { en: "Email", zh: "邮箱" }, name: "me.fzhang@gmail.com", note: { en: "Work and collaboration", zh: "工作与合作" }, href: "mailto:me.fzhang@gmail.com" }
   ],
   skills: [
     { en: "Core engineering", zh: "核心工程", value: "Go · Python · TypeScript / JavaScript · SQL · C / C++ · Java · Shell · RPC · gRPC · REST" },
