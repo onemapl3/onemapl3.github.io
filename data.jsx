@@ -267,11 +267,11 @@ const careerPortfolioData = {
     }
   ],
   contact: [
-    { id: "email", label: { en: "Email", zh: "邮箱" }, handle: "me.fzhang@gmail.com", glyph: "mail", href: "mailto:me.fzhang@gmail.com" },
-    { id: "linkedin", label: "LinkedIn", handle: "fengyizhang-profile", icon: "assets/social/linkedin.png", href: "https://www.linkedin.com/in/fengyizhang-profile" },
-    { id: "github", label: "GitHub", handle: "onemapl3", icon: "assets/social/github.png", href: "https://github.com/onemapl3" },
-    { id: "x", label: "X", handle: "@onemaple7", icon: "assets/social/x.png", href: "https://x.com/onemaple7" },
-    { id: "xhs", label: { en: "rednote", zh: "小红书" }, handle: "一枫ONEMAPLE", icon: "assets/social/xhs.png", href: "https://www.xiaohongshu.com/user/profile/629f209f000000001000966b" }
+    { id: "email", label: { en: "Email", zh: "邮箱" }, handle: "me.fzhang@gmail.com", mark: "mail", href: "mailto:me.fzhang@gmail.com" },
+    { id: "linkedin", label: "LinkedIn", handle: "fengyizhang-profile", mark: "linkedin", href: "https://www.linkedin.com/in/fengyizhang-profile" },
+    { id: "github", label: "GitHub", handle: "onemapl3", mark: "github", href: "https://github.com/onemapl3" },
+    { id: "x", label: "X", handle: "@onemaple7", mark: "x", href: "https://x.com/onemaple7" },
+    { id: "xhs", label: { en: "RedNote", zh: "小红书" }, handle: "一枫ONEMAPLE", mark: "xhs", href: "https://www.xiaohongshu.com/user/profile/629f209f000000001000966b" }
   ],
   skills: [
     { en: "Core engineering", zh: "核心工程", value: "Go · Python · TypeScript / JavaScript · SQL · C / C++ · Java · Shell · RPC · gRPC · REST" },
