@@ -9,8 +9,8 @@ const careerPortfolioData = {
     kicker: { en: "Curriculum Vitae", zh: "Curriculum Vitae · 履历" },
     title: { en: "Systems I built,\nand what changed.", zh: "我构建过的系统，\n和它们改变的数字。" },
     intro: {
-      en: "Senior software engineer with a backend and distributed-systems foundation. I have worked across cloud security, map services, identity, blockchain infrastructure, and satellite digital twins, and now ship AI products end to end.",
-      zh: "高级软件工程师，后端与分布式系统出身。曾在阿里云、滴滴、微软、Nethermind 与 Space AIC 参与云安全、地图服务、身份系统、区块链基础设施与卫星数字孪生；也独立构建 AI 产品，把新的模型能力变成真正可用的完整系统。"
+      en: "Senior software engineer with a backend and distributed-systems foundation, now at Flowith building Agent.Space, where people and agents work together. I have worked across cloud security, map services, identity, blockchain infrastructure, and satellite digital twins, and ship my own AI products end to end.",
+      zh: "高级软件工程师，后端与分布式系统出身，现在在 Flowith 开发多人多 Agent 协作空间 Agent.Space。曾在阿里云、滴滴、微软、Nethermind 与 Space AIC 参与云安全、地图服务、身份系统、区块链基础设施与卫星数字孪生；也独立构建 AI 产品，把新的模型能力变成真正可用的完整系统。"
     }
   },
   evidence: [
@@ -20,12 +20,43 @@ const careerPortfolioData = {
   ],
   career: [
     {
+      id: "flowith",
+      year: "2026",
+      company: "Flowith",
+      role: { en: "Full-Stack Engineer & FDE", zh: "全栈工程师 & FDE" },
+      place: { en: "Shanghai, China", zh: "上海，中国" },
+      dates: { en: "Oct 2026 · Present", zh: "2026.10 · 至今" },
+      category: { en: "Multi-Agent Product & FDE", zh: "多 Agent 产品与 FDE" },
+      impact: { value: "59,000+", en: "Agent Spaces created", zh: "已创建的 Agent Space" },
+      summary: {
+        en: "Designed and shipped Agent.Space, a multiplayer multi-agent workspace across Web, Mac, and iOS, and delivered on-premises enterprise AI workbenches as an FDE.",
+        zh: "设计并交付多人多 Agent 协作平台 Agent.Space（Web / Mac / iOS），并以 FDE 身份为多家大型制造、外贸与国际企业落地私有化 AI 工作台。"
+      },
+      details: {
+        en: [
+          "Designed and shipped Agent.Space across Web, Mac, and iOS so teams can share and continue agent sessions across devices, reaching 59,000+ created Agent Spaces in public beta.",
+          "Solved the 3–5 concurrent session limit by designing Ghost's dual-tier Super Agent architecture (fast-response front tier + silent backstage orchestrator) with stall brakes and runtime merge/release guardrails.",
+          "Balanced shared-host security and productivity with per-(member × workspace) OS isolation, RBAC, guarded Docker, a local subscription gateway, and log-free ephemeral credential channels.",
+          "Built a Human-in-the-Loop CDP browser with Retina WebP and ACK flow control, cutting 15 Mbps scroll catch-up 14× (4,176 ms to 288 ms) and mobile traffic 83.5%.",
+          "Worked as an FDE with large manufacturing, export, and global enterprises to diagnose bottlenecks and ship on-prem AI workbenches integrating ERP, CRM, DingTalk, and 4 carriers under row-level RBAC."
+        ],
+        zh: [
+          "针对团队难以跨设备共享并接续 Agent 会话的痛点，主导设计并交付 Agent.Space 多人协作空间（Web、Mac、iOS 三端），公开 Beta 已支撑 59,000+ 个已创建的 Agent Space。",
+          "为突破单人仅能并行盯 3–5 个会话的上限，设计 Ghost 双层 Super Agent 架构（独立前台快答 + 后台隐身多会话编排），并加入防空转刹车与执行端合并/发布硬拦截。",
+          "平衡共享宿主机的安全与效率，按成员与工作空间落地多租户 OS 级隔离、RBAC、受控 Docker 与本地订阅网关，并构建不落日志的一次性加密凭据与按轮借用审计。",
+          "解决 Agent 网页操作卡死与跨洲弱网延迟，开发对话旁 CDP 实时浏览器并重构流控与 Retina 渲染，15 Mbps 限速滚动追平从 4,176 ms 降至 288 ms（14×），移动端流量降 83.5%。",
+          "作为 FDE 深入多家大型制造、外贸与国际企业诊断业务痛点，打通 ERP、CRM、钉钉与 4 家物流商账单，以行级 RBAC 与可溯源运营助手交付私有化 AI 工作台。"
+        ]
+      },
+      stack: "TypeScript · React · Cloudflare Workers / Durable Objects · SwiftUI · NestJS · BullMQ · PostgreSQL · CDP · MCP"
+    },
+    {
       id: "space-aic",
       year: "2026",
       company: "Space AIC",
       role: { en: "Software Engineer", zh: "软件工程师" },
       place: { en: "Shanghai, China", zh: "上海，中国" },
-      dates: { en: "Mar 2026 · Present", zh: "2026.03 · 至今" },
+      dates: { en: "Mar · Sep 2026", zh: "2026.03 · 09" },
       category: { en: "Digital twin", zh: "数字孪生" },
       impact: { value: "15,000+", en: "satellites supported", zh: "支持卫星规模" },
       summary: {
@@ -163,7 +194,7 @@ const careerPortfolioData = {
       zhTitle: "一站式发布流",
       category: "Tools",
       filter: "tools",
-      status: { en: "Mac download · iOS in TestFlight", zh: "Mac 版可下载 · iOS 内测中" },
+      status: { en: "Mac download · iOS in TestFlight", zh: "Mac 版可下载 · iOS TestFlight 内测中" },
       description: {
         en: "Organize once, and let photos, video, and writing flow on. Gather work from iPhone, iPad, and Mac into one project; OneFlow lays it out the way each platform expects and sends it to Xiaohongshu, Douyin, WeChat Moments, Bilibili, X, and WeChat Official Accounts in one go. The Mac in the study, the iPad in the living room, or a spare iPhone in a drawer can become your publisher: tap publish on the road, and they post for you at home. Mac version available to download; iPhone and iPad in TestFlight.",
         zh: "整理一次，让照片、视频与文字顺流而去。iPhone、iPad、Mac 上的作品收进同一个项目，OneFlow 按每个平台的习惯铺陈妥当，一次发往小红书、抖音、朋友圈、B 站、X 和公众号。书房的 Mac、客厅的 iPad、抽屉里闲置的 iPhone 都能成为你的「发布机」：你在路上点一次发布，它们在家里替你发出。Mac 版可直接下载，iPhone 与 iPad 版在 TestFlight 内测。"

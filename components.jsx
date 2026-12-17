@@ -101,10 +101,10 @@ function CareerSection({ lang }) {
       <SectionIntro
         lang={lang}
         kicker={{ en: "Selected experience · 经历", zh: "Selected experience · 经历" }}
-        title={{ en: "Five systems,\nfive different scales.", zh: "五段经历，\n五种系统尺度。" }}
+        title={{ en: "Six systems,\nsix different scales.", zh: "六段经历，\n六种系统尺度。" }}
         description={{ en: "Each entry adds the context beyond a résumé bullet: why the system needed to change, what constraints mattered, what I owned, and how the result was measured.", zh: "每一段经历都补充简历之外的背景：系统为什么要改、约束是什么、我负责哪一部分、最后如何验证结果。数字出现于上下文中，而不是被做成仪表盘。" }}
       />
-      <div className="section-meta"><span>{lang === "zh" ? "2020 — 至今" : "2020 — now"}</span><span>5 roles</span></div>
+      <div className="section-meta"><span>{lang === "zh" ? "2020 — 至今" : "2020 — now"}</span><span>6 roles</span></div>
       <div className="career-ledger">{data.career.map((item) => <CareerRow key={item.id} item={item} lang={lang} />)}</div>
     </section>
   );

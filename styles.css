@@ -91,8 +91,8 @@ main { width: min(1160px, calc(100% - 88px)); margin: 0 auto; }
 .career-chevron { display: grid; place-items: start end; padding-top: 3px; color: var(--gold); transition: transform 180ms var(--ease-out); }
 .career-entry[open] .career-chevron { transform: rotate(180deg); }
 .career-detail { display: grid; grid-template-columns: 70px minmax(280px, 1.45fr) 1fr; gap: 20px; padding: 0 6px 26px 96px; animation: detail-in 220ms var(--ease-out) both; }
-.career-detail-meta { color: var(--faint-ink); font: 400 11px/1.7 "Lora", Georgia, serif; }
-.career-detail ul { margin: 0; padding-left: 18px; color: var(--soft-ink); font: 400 13px/1.78 "Lora", Georgia, serif; }
+.career-detail-meta { color: var(--faint-ink); font: 400 11px/1.7 "Lora", Georgia, serif; word-break: keep-all; }
+.career-detail ul { margin: 0; padding-left: 18px; color: var(--soft-ink); font: 400 13px/1.78 "Lora", Georgia, serif; text-wrap: pretty; }
 .career-detail li + li { margin-top: 6px; }
 .career-detail-stack { align-self: start; padding-top: 2px; color: var(--gold-dark); font: 400 11px/1.65 "Lora", Georgia, serif; }
 @keyframes detail-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
